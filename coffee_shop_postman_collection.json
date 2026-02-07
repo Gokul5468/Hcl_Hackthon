@@ -1,0 +1,102 @@
+{
+    "info": {
+        "_postman_id": "coffee-shop-simulation",
+        "name": "Coffee Shop Simulation (Port 8070)",
+        "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+    },
+    "item": [
+        {
+            "name": "1. Run 10-Case Batch Simulation",
+            "request": {
+                "method": "POST",
+                "header": [],
+                "url": {
+                    "raw": "http://localhost:8070/api/simulation/run-batch",
+                    "protocol": "http",
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "8070",
+                    "path": [
+                        "api",
+                        "simulation",
+                        "run-batch"
+                    ]
+                }
+            },
+            "response": []
+        },
+        {
+            "name": "2. Get Batch Report (Master Table)",
+            "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                    "raw": "http://localhost:8070/api/simulation/batch-report",
+                    "protocol": "http",
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "8070",
+                    "path": [
+                        "api",
+                        "simulation",
+                        "batch-report"
+                    ]
+                }
+            },
+            "response": []
+        },
+        {
+            "name": "3. Create Single Order",
+            "request": {
+                "method": "POST",
+                "header": [
+                    {
+                        "key": "Content-Type",
+                        "value": "application/json",
+                        "type": "text"
+                    }
+                ],
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\r\n    \"customerName\": \"Test User\",\r\n    \"type\": \"Cappuccino\",\r\n    \"isLoyaltyMember\": true\r\n}"
+                },
+                "url": {
+                    "raw": "http://localhost:8070/api/orders",
+                    "protocol": "http",
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "8070",
+                    "path": [
+                        "api",
+                        "orders"
+                    ]
+                }
+            },
+            "response": []
+        },
+        {
+            "name": "4. Get Live Stats",
+            "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                    "raw": "http://localhost:8070/api/simulation/stats",
+                    "protocol": "http",
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "8070",
+                    "path": [
+                        "api",
+                        "simulation",
+                        "stats"
+                    ]
+                }
+            },
+            "response": []
+        }
+    ]
+}
