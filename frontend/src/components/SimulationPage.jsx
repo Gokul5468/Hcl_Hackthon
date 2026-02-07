@@ -69,7 +69,7 @@ const SimulationPage = () => {
                             <div className="col-span-2 text-center">Avg Wait</div>
                             <div className="col-span-2 text-center">Max Wait</div>
                             <div className="col-span-2 text-center">Staff Load (B1/B2/B3)</div>
-                            <div className="col-span-2 text-center">Complaints (>8m)</div>
+                            <div className="col-span-2 text-center">Complaints (&gt;8m)</div>
                             <div className="col-span-1 text-right">Action</div>
                         </div>
 

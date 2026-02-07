@@ -1,3 +1,4 @@
+import React, { useState, useEffect } from 'react';
 import { getSimulationStats, getOrders } from './services/api';
 import SimulationControls from './components/SimulationControls';
 import BaristaStatus from './components/BaristaStatus';
